@@ -62,18 +62,18 @@
 
 <h3>Photo(n) Stream</h3>
 <div>
-    <a href="https://www.flickr.com/photos/138486769@N02/55724312650/sizes/q/"> <img src="https://live.staticflickr.com/65535/55724312650_000b02653c_q.jpg"/></a>
-    <a href="https://www.flickr.com/photos/daveland2011/55724769992/sizes/q/"> <img src="https://live.staticflickr.com/65535/55724769992_721bca65f0_q.jpg"/></a>
-    <a href="https://www.flickr.com/photos/162376953@N04/55724154808/sizes/q/"> <img src="https://live.staticflickr.com/65535/55724154808_a6d2770cb4_q.jpg"/></a>
+    <a href="https://www.flickr.com/photos/steves-travels/55725231383/sizes/q/"> <img src="https://live.staticflickr.com/65535/55725231383_76d0f0d60e_q.jpg"/></a>
+    <a href="https://www.flickr.com/photos/alcedo-atthis/55726910356/sizes/q/"> <img src="https://live.staticflickr.com/65535/55726910356_8f09386cf2_q.jpg"/></a>
+    <a href="https://www.flickr.com/photos/phils-pixels/55724169032/sizes/q/"> <img src="https://live.staticflickr.com/65535/55724169032_6ae49c912f_q.jpg"/></a>
 </div>
 
 <h3>Weather in Bay Area, California</h3>
 <div class="weather-partial">
 <div class="weather-header" style="height:128px">
-    <img width="128" height="128" src="https://openweathermap.org/themes/openweathermap/assets/vendor/owm/img/widgets/02d.png">
+    <img width="128" height="128" src="https://openweathermap.org/themes/openweathermap/assets/vendor/owm/img/widgets/04n.png">
     <h2 class="weather-right__temperature" 
     style="vertical-align:middle;display:inline-block;height:inherit;line-height:0.5">
-        52°F
+        48°F
     </h2>
 </div>
 <div class="weather-right-card">
@@ -83,19 +83,19 @@
         </tr>
         <tr class="weather-right__items">
         <td class="weather-right__item">Currently</td>
-        <td class="weather-right__item weather-conditions">few clouds</td>
+        <td class="weather-right__item weather-conditions">overcast clouds</td>
         </tr>
         <tr class="weather-right__items">
         <td class="weather-right__item">🌡️Feels like</td>
-        <td class="weather-right__item weather-right__feels">51°F</td>
+        <td class="weather-right__item weather-right__feels">43°F</td>
         </tr>
         <tr class="weather-right__items">
         <td class="weather-right__item">🌪️Wind</td>
-        <td class="weather-right__item weather-right__wind-speed">7mph</td>
+        <td class="weather-right__item weather-right__wind-speed">10mph</td>
         </tr>
         <tr class="weather-right-card__items">
         <td class="weather-right__item">💦Humidity</td>
-        <td class="weather-right__item weather-right__humidity">80%</td>
+        <td class="weather-right__item weather-right__humidity">87%</td>
         </tr>
         <tr class="weather-right__items">
         <td class="weather-right__item">🌅Sunrise</td>
@@ -119,5 +119,5 @@
 </p>
 
 ------------
-<p align="center">Last refresh: Friday, December 25, 2:27 PM PST<br /></p>
+<p align="center">Last refresh: Friday, December 25, 8:29 PM PST<br /></p>
 
